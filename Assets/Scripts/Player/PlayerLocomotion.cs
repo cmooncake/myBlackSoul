@@ -85,7 +85,7 @@ namespace BS
 
             float speed = movementSpeed;
             moveDirection *= speed;
-            
+            moveDirection.y = rigidbody.velocity.y;
             Vector3 projectedVelocity = Vector3.ProjectOnPlane(moveDirection, normalVector);
             rigidbody.velocity = projectedVelocity;
 

@@ -16,7 +16,7 @@
                 },
                 {
                     "name": "Camera",
-                    "type": "Value",
+                    "type": "PassThrough",
                     "id": "4b058da4-4cfb-4089-95de-dca1c9c11dd0",
                     "expectedControlType": "Vector2",
                     "processors": "",
