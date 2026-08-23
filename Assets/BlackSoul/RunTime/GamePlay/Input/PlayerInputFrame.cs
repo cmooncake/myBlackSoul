@@ -1,10 +1,10 @@
-using UnityEngine;
+ï»¿using UnityEngine;
 
 namespace BlackSoul.Gameplay.Input
 {
     /// <summary>
-    /// ±íÊ¾ Gameplay ÔÚµ±Ç°Ö¡ĞèÒªÊ¹ÓÃµÄÍæ¼ÒÊäÈë¡£
-    /// ²»°üº¬¼üÅÌ¡¢Êó±ê»òÊÖ±úµÈ¾ßÌåÉè±¸ĞÅÏ¢¡£
+    /// è¡¨ç¤º Gameplay åœ¨å½“å‰å¸§éœ€è¦ä½¿ç”¨çš„ç©å®¶è¾“å…¥ã€‚
+    /// ä¸åŒ…å«é”®ç›˜ã€é¼ æ ‡æˆ–æ‰‹æŸ„ç­‰å…·ä½“è®¾å¤‡ä¿¡æ¯ã€‚
     /// </summary>
     public readonly struct PlayerInputFrame
     {

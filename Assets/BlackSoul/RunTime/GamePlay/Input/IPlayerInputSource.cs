@@ -1,8 +1,8 @@
-namespace BlackSoul.Gameplay.Input
+ï»¿namespace BlackSoul.Gameplay.Input
 {
     /// <summary>
-    /// Gameplay »ñÈ¡Íæ¼ÒÊäÈëµÄÎ¨Ò»Èë¿Ú¡£
-    /// Gameplay ²»Ó¦¸ÃÖªµÀÊäÈëÀ´×ÔÄÄÖÖÉè±¸¡£
+    /// Gameplay è·å–ç©å®¶è¾“å…¥çš„å”¯ä¸€å…¥å£ã€‚
+    /// Gameplay ä¸åº”è¯¥çŸ¥é“è¾“å…¥æ¥è‡ªå“ªç§è®¾å¤‡ã€‚
     /// </summary>
     public interface IPlayerInputSource
     {

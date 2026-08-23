@@ -1,4 +1,4 @@
-using BlackSoul.Gameplay.Input;
+ï»¿using BlackSoul.Gameplay.Input;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -37,7 +37,7 @@ namespace BlackSoul.Infrastructure.Input
                 return;
             }
 
-            // ¿ËÂ¡Ò»·İÔËĞĞÊ±×Ê²ú£¬±ÜÃâ¶à¸ö¶ÔÏó¹²ÏíÆôÓÃ×´Ì¬¡£
+            // å…‹éš†ä¸€ä»½è¿è¡Œæ—¶èµ„äº§ï¼Œé¿å…å¤šä¸ªå¯¹è±¡å…±äº«å¯ç”¨çŠ¶æ€ã€‚
             runtimeActions = Instantiate(inputActionsAsset);
 
             InputActionMap playerMovement =
