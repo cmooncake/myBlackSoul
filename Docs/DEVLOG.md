@@ -22,8 +22,8 @@
 
 **验收结果：**
 
-- Console：
-- SampleScene：
-- Development Build：
-- 遇到的问题：
-- 解决方法：
+- Console：无 Error/Exception。
+- SampleScene：InputRoot 输入值正常，旧角色控制正常。
+- Development Build：构建并启动通过。
+- 遇到的问题：中文源文件编码和大小写命名不统一。
+- 解决方法：统一 UTF-8，并规范程序集及目录名称。
