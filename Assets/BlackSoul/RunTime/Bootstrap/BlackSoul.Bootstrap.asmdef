@@ -1,0 +1,19 @@
+{
+    "name": "BlackSoul.Bootstrap",
+    "rootNamespace": "",
+    "references": [
+        "GUID:040a29b6376d59349b69fce47c5cd4c4",
+        "GUID:3dce1d4d996b60d4ea1ce45d6903af4f",
+        "GUID:d03963e225fc7a040ad2b4b7e27cd59e",
+        "GUID:08c86e256e9911a429a021d9aa8e6b2c"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

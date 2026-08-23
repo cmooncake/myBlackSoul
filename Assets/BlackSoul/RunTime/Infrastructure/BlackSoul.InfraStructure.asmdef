@@ -1,0 +1,18 @@
+{
+    "name": "BlackSoul.InfraStructure",
+    "rootNamespace": "",
+    "references": [
+        "GUID:040a29b6376d59349b69fce47c5cd4c4",
+        "GUID:3dce1d4d996b60d4ea1ce45d6903af4f",
+        "GUID:75469ad4d38634e559750d17036d5f7c"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

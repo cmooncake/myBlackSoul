@@ -1,0 +1,16 @@
+{
+    "name": "BlackSoul.GamePlay",
+    "rootNamespace": "",
+    "references": [
+        "GUID:040a29b6376d59349b69fce47c5cd4c4"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
