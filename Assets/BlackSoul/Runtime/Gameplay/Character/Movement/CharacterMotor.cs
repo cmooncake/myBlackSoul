@@ -1,5 +1,4 @@
 ﻿using BlackSoul.Gameplay.Character.Grounding;
-using Codice.Client.Common.GameUI;
 using UnityEngine;
 
 namespace BlackSoul.Gameplay.Character.Movement
