@@ -27,3 +27,32 @@
 - Development Build：构建并启动通过。
 - 遇到的问题：中文源文件编码和大小写命名不统一。
 - 解决方法：统一 UTF-8，并规范程序集及目录名称。
+
+## Day 4–5
+
+**完成项：**
+
+1. 创建 CharacterMotor。
+2. 将物理移动迁移到 FixedUpdate。
+3. 创建 PlayerMovementCoordinator。
+4. 创建 CharacterAnimationPresenter。
+5. 创建 GroundProbe。
+6. 配置 Controller Layer 和 GroundMask。
+7. 开启 Rigidbody Interpolation。
+8. 禁用旧 PlayerLocomotion。
+
+**验收结果：**
+
+- Console：无 Error/Exception。
+- 编译：BlackSoul.Gameplay 编译通过。
+- 平地：Grounded 正常，SlopeAngle 约为 0。
+- 15°坡：
+- 30°坡：
+- 55°坡：
+- 边缘离地：
+- 30 FPS 移动时间：
+- 60 FPS 移动时间：
+- 144 FPS 移动时间：
+- Development Build：
+- 遇到的问题：
+- 解决方法：
